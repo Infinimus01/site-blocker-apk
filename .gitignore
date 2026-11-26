@@ -1,0 +1,14 @@
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.gradle
+local.properties
+.idea/
+*.iml
+*.ipr
+source/app/build/
+source/build/
+source/.gradle/
+*.keystore

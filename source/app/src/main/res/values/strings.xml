@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Site Blocker</string>
+    <string name="accessibility_service_name">Site Blocker</string>
+    <string name="accessibility_description">Monitors Samsung Internet to block access to restricted websites.</string>
+</resources>

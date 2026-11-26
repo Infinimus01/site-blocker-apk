@@ -1,0 +1,96 @@
+════════════════════════════════════════════════
+       SITE BLOCKER — INSTALLATION GUIDE
+════════════════════════════════════════════════
+
+This app will block a specific website on your
+Samsung phone. Once installed, it runs silently
+in the background. You don't need to open it again.
+
+
+════════════════════════════════════════════════
+ STEP 1 — ALLOW THE APK TO BE INSTALLED
+════════════════════════════════════════════════
+
+Before installing, you need to allow apps from
+outside the Play Store (you do this once only):
+
+  1. Open  Settings  on your phone
+  2. Tap   Apps
+  3. Tap   the three dots ⋮  (top right corner)
+  4. Tap   Special access
+  5. Tap   Install unknown apps
+  6. Find  My Files  (or Files) in the list
+  7. Turn  "Allow from this source"  ON
+
+
+════════════════════════════════════════════════
+ STEP 2 — INSTALL THE APP
+════════════════════════════════════════════════
+
+  1. Open the file  SiteBlocker-app.apk
+     (from WhatsApp, email, or My Files)
+  2. Tap  Install
+  3. Tap  Done  (do NOT tap Open yet)
+
+
+════════════════════════════════════════════════
+ STEP 3 — ENABLE THE BLOCKER (IMPORTANT!)
+════════════════════════════════════════════════
+
+The app does NOT work until you do this step.
+
+  1. Open  Settings  on your phone
+  2. Tap   Accessibility
+  3. Tap   Installed apps  (or Downloaded apps)
+  4. Tap   Site Blocker
+  5. Turn the switch  ON
+  6. Tap   Allow  when asked
+
+
+That's it! You can now close Settings.
+The app runs silently — no icon, no notification.
+
+
+════════════════════════════════════════════════
+ WHAT HAPPENS NEXT
+════════════════════════════════════════════════
+
+  → You visit the blocked website
+  → A warning screen appears instantly
+  → Back button does nothing
+  → Home button does nothing
+  → The ONLY way to exit is to RESTART your phone
+  → But if you visit the site again after restart,
+    the warning comes back immediately
+
+
+════════════════════════════════════════════════
+ WORKS ON THESE BROWSERS
+════════════════════════════════════════════════
+
+  ✓ Samsung Internet
+  ✓ Google Chrome
+  ✓ Firefox
+  ✓ Brave
+  ✓ Microsoft Edge
+  ✓ Opera
+  ✓ DuckDuckGo
+  ✓ UC Browser
+  ✓ And more...
+
+
+════════════════════════════════════════════════
+ COMMON QUESTIONS
+════════════════════════════════════════════════
+
+Q: I don't see "Site Blocker" in Accessibility?
+A: Uninstall the app, reinstall it, then try again.
+
+Q: The warning doesn't appear when I visit the site?
+A: Make sure Step 3 is done and the switch is ON.
+
+Q: Can I remove this app later?
+A: Yes. Go to Settings → Apps → Site Blocker → Uninstall.
+
+
+════════════════════════════════════════════════
